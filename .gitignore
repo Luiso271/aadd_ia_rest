@@ -1,6 +1,6 @@
 /bin/
 *.class
 /target/
-.project
-.settings/
-.classpath
+./.project
+./.settings/
+./.classpath
