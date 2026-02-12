@@ -28,7 +28,7 @@ public class AppClienteIARest {
 	private void cargarDatosIARest(String contenidoPromptCliente) {
 		
 		String urlProveedorIA = "https://api.groq.com/openai/v1/chat/completions";
-		String apiKey = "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";
+		String apiKey = "aquí_va_el_valor_de_tu_api_key";
 		String modeloIA = "openai/gpt-oss-120b";
 
 		try {
